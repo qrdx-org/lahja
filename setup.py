@@ -67,8 +67,8 @@ setup(
     include_package_data=True,
     install_requires=[
         "async-generator>=1.10,<2",
-        "trio>=0.16,<0.17",
-        "trio_typing>=0.5.0,<0.6.0",
+        "trio>=0.23.0",
+        "trio_typing>=0.10.0",
     ],
     python_requires='>=3.6, <4',
     extras_require=extras_require,
